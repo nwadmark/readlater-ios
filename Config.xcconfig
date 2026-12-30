@@ -1,0 +1,6 @@
+APP_ID = com.nwadmark.ReadLater
+GROUP_ID = group.$(APP_ID)
+GOOGLE_CLIENT_ID =
+REVERSED_CLIENT_ID = com.nwadmark.readlater.unconfigured
+SYNC_HOST =
+#include? "Local.xcconfig"

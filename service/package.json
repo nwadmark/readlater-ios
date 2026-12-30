@@ -1,0 +1,9 @@
+{
+  "name":"readlater-sync",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22"},
+  "scripts":{"test":"node --test", "start":"node server.js"},
+  "dependencies":{"google-auth-library":"^10.5.0","pg":"^8.16.3"},
+  "devDependencies":{"@electric-sql/pglite":"^0.3.14"}
+}
