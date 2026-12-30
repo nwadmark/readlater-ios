@@ -3,4 +3,4 @@ DEVELOPMENT_TEAM = YOURTEAMID
 APP_ID = com.nwadmark.ReadLater
 GOOGLE_CLIENT_ID = 475363956242-4g5m4uscr7gerecqdr1bnsvpq59le8h6.apps.googleusercontent.com
 REVERSED_CLIENT_ID = com.googleusercontent.apps.475363956242-4g5m4uscr7gerecqdr1bnsvpq59le8h6
-SYNC_HOST = your-mobile-service.example.org
+SYNC_HOST = readlater-ios-api.vercel.app
